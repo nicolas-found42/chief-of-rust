@@ -24,7 +24,7 @@ tracing = "0.1.44"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 sha2 = "0.11"
 flate2 = "1.1.10"
-jsonschema = { version = "0.63.2", default-features = false }
+jsonschema = { version = "0.64.1", default-features = false }
 
 pulldown-cmark = { version = "0.13.4", default-features = false, features = ["html"] }
 
